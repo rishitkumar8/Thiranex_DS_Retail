@@ -1,0 +1,26 @@
+# ============================================================
+# Retail Analytics Project — Python Dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# Python version: 3.9+
+
+# ── Core Data Manipulation ───────────────────────────────────
+pandas>=1.5.0
+numpy>=1.23.0
+openpyxl>=3.0.10       # Required to read .xlsx Excel files
+
+# ── Visualization ────────────────────────────────────────────
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ── Machine Learning ─────────────────────────────────────────
+scikit-learn>=1.1.0
+
+# ── Market Basket Analysis ───────────────────────────────────
+mlxtend>=0.21.0        # Apriori + association rules
+
+# ── Time Series Forecasting ──────────────────────────────────
+statsmodels>=0.13.0
+
+# ── Statistical Analysis ─────────────────────────────────────
+scipy>=1.9.0

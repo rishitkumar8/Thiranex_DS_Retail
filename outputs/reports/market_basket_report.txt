@@ -1,0 +1,44 @@
+======================================================================
+   MARKET BASKET ANALYSIS REPORT
+   Generated: 2026-06-08 17:50:34
+======================================================================
+
+  Total Rules Generated  : 61
+  Unique Antecedents     : 34
+  Avg Lift               : 8.210
+  Max Lift               : 27.453
+
+──────────────────────────────────────────────────────────────────────
+  TOP 20 RULES BY LIFT
+──────────────────────────────────────────────────────────────────────
+  #    Antecedent                        → Consequent                        Lift    Conf     Supp
+──────────────────────────────────────────────────────────────────────
+  1    Roses Regency Teacup And Sauce    Green Regency Teacup And Sauce     27.45    0.74   0.0221
+  2    Green Regency Teacup And Sauce    Roses Regency Teacup And Sauce     27.45    0.82   0.0221
+  3    Bathroom Metal Sign               Toilet Metal Sign                  19.06    0.53   0.0217
+  4    Toilet Metal Sign                 Bathroom Metal Sign                19.06    0.79   0.0217
+  5    Pink Cream Felt Craft Trinket     Pink Blue Felt Craft Trinket B     13.88    0.47   0.0203
+  6    Pink Blue Felt Craft Trinket B    Pink Cream Felt Craft Trinket      13.88    0.59   0.0203
+  7    Wood 2 Drawer Cabinet White Fi    Wood S/3 Cabinet Ant White Fin     13.75    0.60   0.0221
+  8    Wood S/3 Cabinet Ant White Fin    Wood 2 Drawer Cabinet White Fi     13.75    0.51   0.0221
+  9    Strawberry Ceramic Trinket Box    Sweetheart Ceramic Trinket Box     10.01    0.46   0.0340
+  10   Sweetheart Ceramic Trinket Box    Strawberry Ceramic Trinket Box     10.01    0.74   0.0340
+  11   Gin + Tonic Diet Metal Sign       Cook With Wine Metal Sign           9.87    0.45   0.0226
+  12   Cook With Wine Metal Sign         Gin + Tonic Diet Metal Sign         9.87    0.50   0.0226
+  13   Wooden Frame Antique White        Wooden Picture Frame White Fin      9.84    0.57   0.0347
+  14   Wooden Picture Frame White Fin    Wooden Frame Antique White          9.84    0.60   0.0347
+  15   Heart Of Wicker Large             Heart Of Wicker Small               8.57    0.53   0.0341
+  16   Heart Of Wicker Small             Heart Of Wicker Large               8.57    0.55   0.0341
+  17   60 Teatime Fairy Cake Cases       Pack Of 60 Dinosaur Cake Cases      8.47    0.32   0.0207
+  18   Pack Of 60 Dinosaur Cake Cases    60 Teatime Fairy Cake Cases         8.47    0.55   0.0207
+  19   Lunch Bag Spaceboy Design         Lunch Bag Suki  Design              8.28    0.40   0.0231
+  20   Lunch Bag Suki  Design            Lunch Bag Spaceboy Design           8.28    0.47   0.0231
+
+──────────────────────────────────────────────────────────────────────
+  BUSINESS RECOMMENDATIONS
+──────────────────────────────────────────────────────────────────────
+  1. Cross-sell: Recommend consequent products to buyers of antecedents.
+  2. Bundling: Package top pairs (lift > 3) as gift sets with a bundle price.
+  3. Email targeting: Send targeted emails recommending B to buyers of A.
+  4. Website: Implement 'Frequently bought together' widget using top rules.
+======================================================================

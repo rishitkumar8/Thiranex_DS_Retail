@@ -1,0 +1,66 @@
+2026-06-09 16:15:50  INFO      ======================================================================
+2026-06-09 16:15:50  INFO        RETAIL ANALYTICS PIPELINE — START
+2026-06-09 16:15:50  INFO        2026-06-09 16:15:50
+2026-06-09 16:15:50  INFO      ======================================================================
+2026-06-09 16:15:50  INFO      
+2026-06-09 16:15:50  INFO        RUNNING: Data Cleaning
+2026-06-09 16:15:55  INFO      ============================================================
+2026-06-09 16:15:55  INFO        DATA CLEANING PIPELINE — START
+2026-06-09 16:15:55  INFO      ============================================================
+2026-06-09 16:15:55  INFO      STEP 1: LOADING DATA
+2026-06-09 16:15:55  INFO      Loading sheet: Year 2009-2010 …
+2026-06-09 16:16:36  INFO      Loading sheet: Year 2010-2011 …
+2026-06-09 16:17:13  INFO      Loaded 1067371 total records (Sheet A: 525461  |  Sheet B: 541910)
+2026-06-09 16:17:13  INFO      STEP 2: DATASET INSPECTION
+2026-06-09 16:17:13  INFO      Shape          : 1067371 rows  ×  8 columns
+2026-06-09 16:17:14  INFO      Memory         : 249.05 MB
+2026-06-09 16:17:14  INFO      Duplicate rows : 34335
+2026-06-09 16:17:14  INFO      Missing values per column:
+2026-06-09 16:17:15  INFO        Description              4382  ( 0.41%)
+2026-06-09 16:17:15  INFO        Customer ID            243007  (22.77%)
+2026-06-09 16:17:15  INFO      Column dtypes:
+2026-06-09 16:17:15  INFO        Invoice              object
+2026-06-09 16:17:15  INFO        StockCode            object
+2026-06-09 16:17:15  INFO        Description          object
+2026-06-09 16:17:15  INFO        Quantity             int64
+2026-06-09 16:17:15  INFO        InvoiceDate          datetime64[us]
+2026-06-09 16:17:15  INFO        Price                float64
+2026-06-09 16:17:15  INFO        Customer ID          float64
+2026-06-09 16:17:15  INFO        Country              str
+2026-06-09 16:17:15  INFO      STEP 3: STANDARDIZING COLUMN NAMES
+2026-06-09 16:17:15  INFO      Columns after renaming: ['Invoice', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'Price', 'CustomerID', 'Country']
+2026-06-09 16:17:15  INFO      STEP 4: HANDLING MISSING VALUES
+2026-06-09 16:17:15  INFO      Dropped 243007 rows with missing CustomerID (22.8% of total)
+2026-06-09 16:17:15  INFO      Filled 0 missing Description values with 'Unknown'
+2026-06-09 16:17:15  INFO      STEP 5: REMOVING DUPLICATES
+2026-06-09 16:17:15  INFO      Removed 26479 duplicate rows
+2026-06-09 16:17:15  INFO      STEP 6: HANDLING CANCELLED INVOICES
+2026-06-09 16:17:16  INFO      Remaining sales transactions: 779495
+2026-06-09 16:17:16  INFO      STEP 7: VALIDATING QUANTITIES
+2026-06-09 16:17:16  INFO      Quantity stats after cleaning: min=1  max=80995  mean=13.5
+2026-06-09 16:17:16  INFO      STEP 8: VALIDATING PRICES
+2026-06-09 16:17:16  INFO      Price stats after cleaning: min=£0.00  max=£10953.50  mean=£3.22
+2026-06-09 16:17:16  INFO      STEP 9: REMOVING ADMINISTRATIVE RECORDS
+2026-06-09 16:17:17  INFO      Removed 2553 administrative / non-product records
+2026-06-09 16:17:17  INFO      Admin StockCodes excluded: {'CRUK', 'S', 'M', 'PADS', 'DOT', 'BANK CHARGES', 'AMAZONFEE', 'D', 'POST'}
+2026-06-09 16:17:17  INFO      STEP 10: DATETIME CONVERSION AND FEATURE EXTRACTION
+2026-06-09 16:17:17  INFO      Temporal features added: Year, Month, Quarter, Day, DayOfWeek, DayName, WeekOfYear, Hour
+2026-06-09 16:17:17  INFO      STEP 11: FEATURE ENGINEERING
+2026-06-09 16:17:19  INFO      Unique customers  : 5862
+2026-06-09 16:17:19  INFO      Unique products   : 4625
+2026-06-09 16:17:19  INFO      Unique invoices   : 36645
+2026-06-09 16:17:19  INFO      Countries covered : 41
+2026-06-09 16:17:19  INFO      STEP 12: OUTLIER ANALYSIS (detect only, no removal)
+2026-06-09 16:17:19  INFO      Quantity         outliers=36741 (4.73%)  upper_fence=42.00
+2026-06-09 16:17:19  INFO      Price            outliers=17104 (2.20%)  upper_fence=11.25
+2026-06-09 16:17:19  INFO      TotalRevenue     outliers=40357 (5.19%)  upper_fence=64.35
+2026-06-09 16:17:19  INFO      STEP 13: DTYPE OPTIMIZATION
+2026-06-09 16:17:20  INFO      STEP 14: SAVING CLEANED DATA
+2026-06-09 16:17:26  INFO      Saved: cleaned_data.csv  (776872 rows × 17 cols)
+2026-06-09 16:17:26  INFO      Audit report saved: data_cleaning_report.txt
+2026-06-09 16:17:26  INFO      ============================================================
+2026-06-09 16:17:26  INFO        DATA CLEANING PIPELINE — COMPLETE
+2026-06-09 16:17:26  INFO        Final shape: 776872 rows × 17 columns
+2026-06-09 16:17:26  INFO      ============================================================
+2026-06-09 16:17:26  INFO      
+2026-06-09 16:17:26  INFO        RUNNING: Exploratory Data Analysis

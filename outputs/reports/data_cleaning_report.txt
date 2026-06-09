@@ -1,0 +1,22 @@
+========================================================
+       DATA CLEANING AUDIT REPORT
+       Generated: 2026-06-09 16:17:26
+========================================================
+
+  Initial records              :    1,067,371
+  Removed — missing CustomerID :      243,007
+  Removed — duplicates         :       26,479
+  Separated — cancellations    :       18,390
+  Removed — invalid Quantity   :            0
+  Removed — invalid Price      :           70
+  Removed — admin records      :        2,553
+
+  Final clean records          :      776,872
+  Records removed (total)      :      290,499
+  Data retention rate          :        72.8%
+
+  Outlier Summary (3×IQR fence, no removal):
+    Quantity          :  36741 rows (4.73%)  upper fence = 42.0
+    Price             :  17104 rows (2.20%)  upper fence = 11.25
+    TotalRevenue      :  40357 rows (5.20%)  upper fence = 64.35
+========================================================

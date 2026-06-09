@@ -1,0 +1,48 @@
+======================================================================
+   RFM CUSTOMER SEGMENTATION REPORT
+   Generated: 2026-06-08 17:50:26
+======================================================================
+
+  Total Customers Segmented : 5,862
+
+──────────────────────────────────────────────────────────────────────
+  Segment                    Customers   Avg R   Avg F  Avg M (£)    Revenue (£)
+──────────────────────────────────────────────────────────────────────
+  Champions                      1,292      20    17.0      9,032     11,668,966
+  Loyal Customers                1,547     135     5.9      2,311      3,575,731
+  At Risk                          501     498     3.2      1,275        638,620
+  Other                            236     260     2.3      1,911        450,975
+  Potential Loyalists              989      63     1.7        402        397,652
+  Need Attention                   277     310     2.2        503        139,286
+  Hibernating                      640     567     1.1        206        132,155
+  About To Sleep                   380     320     1.1        216         82,238
+
+──────────────────────────────────────────────────────────────────────
+  RECOMMENDED ACTIONS PER SEGMENT
+──────────────────────────────────────────────────────────────────────
+
+  [Champions]
+    Reward loyalty. Up-sell premium products. Ask for referrals.
+
+  [Loyal Customers]
+    Offer loyalty programme. Upsell. Solicit product reviews.
+
+  [At Risk]
+    Personalised win-back email. Heavy discount. Call high-value ones.
+
+  [Other]
+    Review individually.
+
+  [Potential Loyalists]
+    Membership or loyalty programme. Recommend related products.
+
+  [Need Attention]
+    Limited-time offer. Personalised recommendation. Re-engage now.
+
+  [Hibernating]
+    Offer relevant product. Revisit value proposition.
+
+  [About To Sleep]
+    Share valuable resources. Recommend trending products.
+
+======================================================================

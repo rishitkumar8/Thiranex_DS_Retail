@@ -1,0 +1,28 @@
+============================================================
+   EXPLORATORY DATA ANALYSIS — SUMMARY REPORT
+   Generated: 2026-06-08 17:50:24
+============================================================
+
+── DATASET OVERVIEW ─────────────────────────────────
+  Total Revenue       : £  17,085,624.29
+  Unique Customers    :           5,862
+  Unique Invoices     :          36,645
+  Unique Products     :           4,625
+  Countries           :              41
+  Average Order Value : £        466.25
+
+── KEY INSIGHTS ─────────────────────────────────────
+   1. Peak revenue month: 2010-11  (£1,157,278)
+   2. Annual revenue: 2009: £678,380  |  2010: £8,229,081  |  2011: £8,178,164
+   3. Top country: United Kingdom  |  Top international: EIRE
+   4. #1 revenue product: 'Regency Cakestand 3 Tier'  (£277,656)
+   5. Top customer: ID 18102  (£580,987 total spend)
+   6. Average order value: £421.88  |  Median: £302.57
+   7. Highest revenue day: Thursday  (£3,691,054)
+   8. Q4 (Oct–Dec) consistently shows the highest revenue — Christmas gifting season effect.
+   9. One-time buyers: 1,626 (27.7%)  |  Mean orders/customer: 6.3
+  10. Q4 is the highest-revenue quarter in every year (gift-buying season).
+  11. Highest-volume product: 'World War 2 Gliders Asstd Designs'  (105,185 units)
+  12. Total unique customers: 5,862
+
+============================================================
